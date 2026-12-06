@@ -2,7 +2,7 @@
 // perhaps visualise as simplified cat sketches or have the data draw out her
 // or represent in circles/ shapes of different colour and size
 // wake up = #FDFFB2 yellow
-// demand = #E9B2FF pruple
+// demand = #AD6FFF pruple
 // hungry = #FFDCB2 orange
 // greeting = #B2FFB7 green
 // angry = #FF4B4B red
@@ -11,6 +11,16 @@
 // loud = big iris
 // normal = med iris
 // quiet = small iris
+
+
+PImage img;
+
+boolean l = false;
+boolean u = false;
+boolean n = false;
+boolean a = false;
+    
+
 
 Cat cat1;
 Cat cat2;
@@ -115,7 +125,9 @@ Cat cat100;
 
 
 void setup() {
-  size(1000, 1000);
+  size(990, 1000);
+ 
+  img = loadImage("luna.JPG");
 
   color wake;
   wake = #FDFFB2;
@@ -124,7 +136,7 @@ void setup() {
   greeting = #B2FFB7;
 
   color demand;
-  demand = #E9B2FF;
+  demand = #AD6FFF;
 
   color hungry;
   hungry =  #FFDCB2;
@@ -148,23 +160,167 @@ void setup() {
   l=12;
 
 
-  cat1 = new Cat(0, 0, l, color(wake));
+  cat1 = new Cat(0, 0, l, color(demand));
 
   cat2 = new Cat(70, 0, s, color(greeting));
 
   cat3 = new Cat(140, 0, m, color(demand));
 
   cat4 = new Cat(210, 0, m, color(greeting));
+
+  cat5 = new Cat(280, 0, s, color(wake));
+  
+  cat6 = new Cat(350, 0, s, color(wake));
+  
+  cat7 = new Cat(420, 0, l, color(demand));
+  
+  cat8 = new Cat(490, 0, s, color(demand));
+  
+  cat9 = new Cat(560, 0, l, color(talk));
+  
+  cat10 = new Cat(630, 0, m, color(greeting));
+  
+  cat11 = new Cat(700, 0, l, color(demand));
+  
+  cat12 = new Cat(770, 0, l, color(hungry));
+  
+  cat13 = new Cat(840, 0, s, color(company));
+  
+  cat14 = new Cat(910, 0, s, color(angry));
+  
+  cat15 = new Cat(0, 70, l, color(company));
+  
+  cat16 = new Cat(70, 70, l, color(talk));
+  
+  cat17 = new Cat(140, 70, s, color(greeting));
+  
+  cat18 = new Cat(210, 70, l, color(company));
+  
+  cat19 = new Cat(280, 70, m, color(demand));
+  
+  cat20 = new Cat(350, 70, m, color(talk));
+  
+  cat21 = new Cat(420, 70, l, color(company));
+  
+  cat22= new Cat(490, 70, m, color(company));
+  
+  cat23 = new Cat(560, 70, l, color(company));
+  
+  cat24 = new Cat(630, 70, l, color(demand));
+  
+  cat25 = new Cat(700, 70, m, color(talk));
+  
+  cat26 = new Cat(770, 70, m, color(hungry));
+  
+  cat27 = new Cat(840, 70, l, color(hungry));
+  
+  cat28 = new Cat(910, 70, m, color(company));
+  
+  cat29 = new Cat(0, 140, s, color(hungry));
+  
+  cat30 = new Cat(70, 140, m, color(company));
+  
+  cat31 = new Cat(140, 140, m, color(hungry));
+  
+  cat32 = new Cat(210, 140, m, color(hungry));
+  
+  cat33 = new Cat(280, 140, m, color(talk));
+  
+  cat34 = new Cat(350, 140, m, color(talk));
+  
+  cat35 = new Cat(420, 140, m, color(demand));
+  
+  cat36 = new Cat(490, 140, s, color(company));
+  
+  cat37 = new Cat(560, 140, l, color(hungry));
+  
+  cat38 = new Cat(630, 140, l, color(demand));
+  
+  cat39 = new Cat(700, 140, m, color(company));
+  
+  cat40 = new Cat(770, 140, m, color(hungry));
+
+  cat41 = new Cat(840, 140, m, color(hungry));
+  
+  cat42 = new Cat(910, 140, l, color(company));
+  
+  cat43 = new Cat(0, 210, m, color(demand));
+  
+  cat44 = new Cat(70, 210, l, color(angry));
+  
+  cat45 = new Cat(140, 210, m, color(demand));
+  
+  cat46 = new Cat(210, 210, l, color(hungry));
+  
+  cat47 = new Cat(280, 210, l, color(hungry));
+  
+  cat48 = new Cat(350, 210, m, color(talk));
+  
+  cat49 = new Cat(420, 210, m, color(company));
+  
+  cat50 = new Cat(490, 210, m, color(talk));
 }
 
 
 void draw() {
   background(150);
-
+ 
   cat1.display();
   cat2.display();
   cat3.display();
   cat4.display();
+  cat5.display();
+  cat6.display();
+  cat7.display();
+  cat8.display();
+  cat9.display();
+ cat10.display();
+  cat11.display();
+cat12.display();
+cat13.display();
+cat14.display();
+cat15.display();
+cat16.display();
+cat17.display();
+cat18.display();
+cat19.display();
+cat20.display();
+cat21.display();
+cat22.display();
+cat23.display();
+cat24.display();
+cat25.display();
+cat26.display();
+cat27.display();
+cat28.display();
+cat29.display();
+cat30.display();
+cat31.display();
+cat32.display();
+cat33.display();
+cat34.display();
+cat35.display();
+cat36.display();
+cat37.display();
+cat38.display();
+cat39.display();
+cat40.display();
+cat41.display();
+cat42.display();
+cat43.display();
+cat44.display();
+cat45.display();
+cat46.display();
+cat47.display();
+cat48.display();
+cat49.display();
+cat50.display();
+
+
+if (l && u && n && a) {
+    image(img, 0, 0, width, height);
+  
+}
 }
 
 class Cat {
@@ -224,4 +380,20 @@ class Cat {
 
     popMatrix();
   }
+}
+  
+ 
+
+ void keyPressed() {
+  if (key == 'l') l = true;
+  if (key == 'u') u = true;
+  if (key == 'n') n = true;
+  if (key == 'a') a = true;
+}
+
+void keyReleased() {
+  if (key == 'l') l = false;
+  if (key == 'u') u = false;
+  if (key == 'n') n = false;
+  if (key == 'a') a = false;
 }
