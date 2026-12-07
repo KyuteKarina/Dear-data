@@ -122,12 +122,24 @@ Cat cat97;
 Cat cat98;
 Cat cat99;
 Cat cat100;
+Cat cat101;
+Cat cat102;
+Cat cat103;
+Cat cat104;
+Cat cat105;
+Cat cat106;
+Cat cat107;
+Cat cat108;
+Cat cat109;
+Cat cat110;
+Cat cat111;
+Cat cat112;
 
 
 void setup() {
-  size(990, 1000);
+  size(990, 600);
  
-  img = loadImage("luna.JPG");
+  img = loadImage("luna1.jpg");
 
   color wake;
   wake = #FDFFB2;
@@ -259,6 +271,135 @@ void setup() {
   cat49 = new Cat(420, 210, m, color(company));
   
   cat50 = new Cat(490, 210, m, color(talk));
+  
+  cat51 = new Cat(560, 210, s, color(demand));
+  
+  cat52 = new Cat(630, 210, m, color(angry));
+  
+  cat53 = new Cat(700, 210, m, color(company));
+  
+  cat54 = new Cat(770, 210, m, color(greeting));
+  
+  cat55 = new Cat(840, 210, l, color(company));
+  
+  cat56 = new Cat(910, 210, l, color(talk));
+  
+  cat57 = new Cat(0, 280, m, color(company));
+  
+  cat58 = new Cat(70, 280, m, color(demand));
+  
+  cat59 = new Cat(140, 280, m, color(talk));
+  
+  cat60 = new Cat(210, 280, l, color(hungry));
+  
+  cat61 = new Cat(280, 280, m, color(angry));
+  
+  cat62 = new Cat(350, 280, l, color(hungry));
+  
+  cat63 = new Cat(420, 280, m, color(angry));
+  
+  cat64 = new Cat(490, 280, m, color(hungry));
+  
+  cat65 = new Cat(560, 280, l, color(hungry));
+  
+  cat66 = new Cat(630, 280, m, color(hungry));
+  
+  cat67 = new Cat(700, 280, l, color(hungry));
+  
+  cat68 = new Cat(770, 280, m, color(hungry));
+  
+  cat69 = new Cat(840, 280, l, color(talk));
+
+  cat70 = new Cat(910, 280, l, color(talk));
+  
+  cat71 = new Cat(0, 350, m, color(hungry));
+  
+  cat72 = new Cat(70, 350, l, color(talk));
+  
+  cat73 = new Cat(140, 350, s, color(talk));
+  
+  cat74 = new Cat(210, 350, l, color(demand));
+  
+  cat75 = new Cat(280, 350, m, color(talk));
+  
+  cat76 = new Cat(350, 350, m, color(demand));
+  
+  cat77 = new Cat(420, 350, l, color(hungry));
+  
+  cat78 = new Cat(490, 350, m, color(hungry));
+  
+  cat79 = new Cat(560, 350, m, color(hungry));
+  
+  cat80 = new Cat(630, 350, m, color(talk));
+  
+  cat81 = new Cat(700, 350, l, color(hungry));
+  
+  cat82 = new Cat(770, 350, m, color(hungry));
+  
+  cat83 = new Cat(840, 350, l, color(hungry));
+  
+  cat84 = new Cat(910, 350, l, color(demand));
+  
+  cat85 = new Cat(0, 420, l, color(talk));
+  
+  cat86 = new Cat(70, 420, s, color(talk));
+  
+  cat87 = new Cat(140, 420, l, color(talk));
+  
+  cat88 = new Cat(210, 420, m, color(demand));
+  
+  cat89 = new Cat(280, 420, l, color(company));
+  
+  cat90 = new Cat(350, 420, l, color(demand));
+  
+  cat91 = new Cat(420, 420, m, color(hungry));
+  
+  cat92 = new Cat(490, 420, m, color(hungry));
+  
+  cat93 = new Cat(560, 420, l, color(talk));
+  
+  cat94 = new Cat(630, 420, l, color(company));
+  
+  cat95 = new Cat(700, 420, m, color(demand));
+  
+  cat96 = new Cat(770, 420, l, color(talk));
+  
+  cat97 = new Cat(840, 420, m, color(greeting));
+  
+  cat98 = new Cat(910, 420, s, color(company));
+  
+  cat99 = new Cat(0, 490, m, color(talk));
+  
+  cat100 = new Cat(70, 490, l, color(hungry));
+  
+  cat101 = new Cat(140, 490, m, color(greeting));
+  
+    cat102 = new Cat(210, 490, s, color(wake));
+    
+  cat103 = new Cat(280, 490, m, color(company));
+  
+  cat104 = new Cat(350, 490, l, color(angry));
+  
+  cat105 = new Cat(420, 490, m, color(hungry));
+  
+    cat106 = new Cat(490, 490, s, color(wake));
+    
+  cat107 = new Cat(560, 490, m, color(hungry));
+  
+  cat108 = new Cat(630, 490, l, color(demand));
+  
+  cat109 = new Cat(700, 490, m, color(demand));
+  
+  cat110 = new Cat(770, 490, s, color(talk));
+  
+  cat111 = new Cat(840, 490, l, color(hungry));
+  
+  cat112 = new Cat(910, 490, m, color(demand));
+
+
+
+
+
 }
 
 
@@ -315,6 +456,68 @@ cat47.display();
 cat48.display();
 cat49.display();
 cat50.display();
+cat51.display();
+cat52.display();
+cat53.display();
+cat54.display();
+cat55.display();
+cat56.display();
+cat57.display();
+cat58.display();
+cat59.display();
+cat60.display();
+cat61.display();
+cat62.display();
+cat63.display();
+cat64.display();
+cat65.display();
+cat66.display();
+cat67.display();
+cat68.display();
+cat69.display();
+cat70.display();
+cat71.display();
+cat72.display();
+cat73.display();
+cat74.display();
+cat75.display();
+cat76.display();
+cat77.display();
+cat78.display();
+cat79.display();
+cat80.display();
+cat81.display();
+cat82.display();
+cat83.display();
+cat84.display();
+cat85.display();
+cat86.display();
+cat87.display();
+cat88.display();
+cat89.display();
+cat90.display();
+cat91.display();
+cat92.display();
+cat93.display();
+cat94.display();
+cat95.display();
+cat96.display();
+cat97.display();
+cat98.display();
+cat99.display();
+cat100.display();
+cat101.display();
+cat102.display();
+cat103.display();
+cat104.display();
+cat105.display();
+cat106.display();
+cat107.display();
+cat108.display();
+cat109.display();
+cat110.display();
+cat111.display();
+cat112.display();
 
 
 if (l && u && n && a) {
